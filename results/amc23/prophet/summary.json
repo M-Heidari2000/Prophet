@@ -1,0 +1,13 @@
+{
+  "sample_count": 40,
+  "parser_accuracy": 0.075,
+  "avg_answer_char_length": 566.375,
+  "avg_answer_token_count": 234.575,
+  "avg_generated_token_count": 256.0,
+  "avg_generation_time_seconds": 15.006138315354473,
+  "avg_tokens_per_second": 47.17633708694058,
+  "avg_prompt_token_count": 85.825,
+  "avg_actual_steps": 189.25,
+  "avg_speedup_estimate": 4.1819678760418695,
+  "early_exit_rate": 1.0
+}
